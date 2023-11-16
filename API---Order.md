@@ -1,0 +1,96 @@
+# Order
+
+## 주문서 생성 (C)
+
+### request
+
+```json
+[POST] /api/order/create
+```
+
+### reponse
+
+| value  | http status code |
+| ------ | ---------------- |
+| `json` | 201              |
+| ` `    | 500              |
+
+```json
+{
+	"orderId": 1,
+	"userId": 1,
+	"orderUrl": "http://one-shot.io/sdli9ursd",
+	"service": 0,
+	"createdTime": "2023-11-16 10:57:31",
+	"updatedTime": null
+}
+```
+
+## 주문 내역 조회 (R)
+
+### request
+
+```json
+[GET] /api/order
+```
+
+| query string          |
+| --------------------- |
+| `orderCode=sdli9ursd` |
+| `admin=1`             |
+
+### reponse
+
+| value  | http status code | 설명      |
+| ------ | ---------------- | --------- |
+| `0`    | 204              | 메뉴 선택 |
+| `json` | 200              | 주문 결과 |
+| `1`    | 204              | 주문 종료 |
+
+```json
+{
+	"order": {
+		"orderId": 1,
+		"userId": 1,
+		"orderUrl": "http://one-shot.io/sdli9ursd",
+		"service": 0,
+		"createdTime": "2023-11-16 10:57:31",
+		"updatedTime": null
+	},
+	"orderDetail": [
+		{
+			"orderDetailId": 1,
+			"orderId": 1,
+			"menuId": 1,
+			"orderUser": "김싸피",
+			"amount": 2,
+			"createdTime": "2023-11-16 10:57:31",
+			"updatedTime": null
+		},
+		{
+			"orderDetailId": 2,
+			"orderId": 1,
+			"menuId": 1,
+			"orderUser": "홍싸피",
+			"amount": 2,
+			"createdTime": "2023-11-16 10:57:31",
+			"updatedTime": null
+		}
+	]
+}
+```
+
+## 주문서 삭제 (D)
+
+### request
+
+```json
+[DELETE] /api/order/delete/{orderId}
+```
+
+### reponse
+
+| value | http status code |
+| ----- | ---------------- |
+| `0`   | 500              |
+| `1`   | 200              |

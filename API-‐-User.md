@@ -10,7 +10,7 @@
 {
     "eamil": "kim@ssafy.com",
     "password": 1234,
-    "nickname": "김싸피",
+    "nickname": "김싸피"
 }
 ```
 
@@ -30,7 +30,7 @@
 
 {
     "email": "junghoon1039@gmail.com",
-    "password": "000123",
+    "password": "000123"
 }
 ```
 
@@ -43,13 +43,13 @@
 
 ```json
 {
-    "userId": 2,
-    "email": "junghoon1039@gmail.com",
-    "password": "000123",
-    "nickname": "관리자",
-    "admin": 1,
-    "createdTime": "2023-11-16 10:57:31",
-    "updatedTime": null
+	"userId": 2,
+	"email": "junghoon1039@gmail.com",
+	"password": "000123",
+	"nickname": "관리자",
+	"admin": 1,
+	"createdTime": "2023-11-16 10:57:31",
+	"updatedTime": null
 }
 ```
 
@@ -72,7 +72,7 @@
 ### request
 
 ```json
-[PATCH] /api/user/modify/{user_id}
+[PATCH] /api/user/update/{userId}
 
 {
     "password": "000123",
@@ -93,7 +93,7 @@
 ### request
 
 ```json
-[DELETE] /api/user/remove/{user_id}
+[DELETE] /api/user/delete/{userId}
 ```
 
 ### reponse
@@ -103,4 +103,3 @@
 | `0`   | 500              |
 | `1`   | 200              |
 
----
