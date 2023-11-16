@@ -16,14 +16,7 @@
 | ` `    | 500              |
 
 ```json
-{
-	"orderId": 1,
-	"userId": 1,
-	"orderUrl": "http://one-shot.io/sdli9ursd",
-	"service": 0,
-	"createdTime": "2023-11-16 10:57:31",
-	"updatedTime": null
-}
+"sdli9ursd"
 ```
 
 ## 주문 내역 조회 (R)
