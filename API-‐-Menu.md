@@ -26,18 +26,13 @@
 | `0`   | 500              |
 | `1`   | 201              |
 
-## 메뉴 조회 (R)
+## 브랜드 메뉴 조회 (R)
 
 ### request
 
 ```json
-[GET] /api/menu
+[GET] /api/menu?brandId={brandId}
 ```
-
-| query string |
-| ------------ |
-| `brandId=1`  |
-| `menuId=1`   |
 
 ### reponse
 
@@ -73,6 +68,36 @@
 		"updatedTime": null
 	}
 ]
+```
+
+## 개별 메뉴 조회 (R)
+
+### request
+
+```json
+[GET] /api/menu/{menuId}
+```
+
+### response
+
+|        | http status code |
+| ------ | ---------------- |
+| `json` | 200              |
+| ` `    | 401              |
+
+```json
+{
+	"menuId": 1,
+	"brandId": 1,
+	"menuName": "아이스 카페 아메리카노",
+	"img": "http://img.com",
+	"price": 4500,
+	"size": "tall 355ml",
+	"temperature": "ICE",
+	"type": "COFFEE",
+	"createdTime": "2023-11-16 10:57:31",
+	"updatedTime": null
+}
 ```
 
 ## 메뉴 수정 (U)
