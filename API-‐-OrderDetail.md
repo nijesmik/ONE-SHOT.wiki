@@ -53,7 +53,7 @@
 
 {
     "menuId": 1,
-    "amount": 2,
+    "amount": 2
 }
 ```
 
