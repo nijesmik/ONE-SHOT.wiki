@@ -15,10 +15,9 @@
     "sizeName": "tall 355ml",
     "temperature": "ICE"
 }
-
+```
 -- size : "S" | "M" | "L"
 -- temperature : "ICE" | "HOT" | "ELSE"
-```
 
 ### response
 
@@ -68,9 +67,9 @@
     "sizeName": "tall 355ml",
     "temperature": "ICE"
 }
+```
 -- size : "S" | "M" | "L"
 -- temperature : "ICE" | "HOT" | "ELSE"
-```
 
 ### response
 
