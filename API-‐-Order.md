@@ -8,6 +8,7 @@
 [POST] /api/order/create
 ```
 service : 0 | 1
+
 비회원은 user_id를 0으로 세션에 등록해야함
 
 ### reponse
