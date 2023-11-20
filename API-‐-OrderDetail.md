@@ -49,7 +49,7 @@
 ### request
 
 ```json
-[PATCH] /api/order-detail/{orderDetailId}
+[PATCH] /api/order-detail/update/{orderDetailId}
 
 {
     "menuId": 1,
@@ -69,7 +69,7 @@
 ### request - delete
 
 ```json
-[DELETE] /api/order-detail/{orderDetailId}
+[DELETE] /api/order-detail/delete/{orderDetailId}
 ```
 
 ### reponse
