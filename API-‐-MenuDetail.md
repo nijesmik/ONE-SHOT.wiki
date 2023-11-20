@@ -16,8 +16,8 @@
     "temperature": "ICE"
 }
 ```
--- size : "S" | "M" | "L"
--- temperature : "ICE" | "HOT" | "ELSE"
+size : "S" | "M" | "L"
+temperature : "ICE" | "HOT" | "ELSE"
 
 ### response
 
@@ -68,8 +68,8 @@
     "temperature": "ICE"
 }
 ```
--- size : "S" | "M" | "L"
--- temperature : "ICE" | "HOT" | "ELSE"
+size : "S" | "M" | "L"
+temperature : "ICE" | "HOT" | "ELSE"
 
 ### response
 
