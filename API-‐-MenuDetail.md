@@ -1,4 +1,4 @@
-# Menu
+# MenuDetail
 
 ## 메뉴 상세 추가 (C)
 
@@ -68,6 +68,8 @@
     "sizeName": "tall 355ml",
     "temperature": "ICE"
 }
+-- size : "S" | "M" | "L"
+-- temperature : "ICE" | "HOT" | "ELSE"
 ```
 
 ### response
