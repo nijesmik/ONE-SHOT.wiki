@@ -12,9 +12,6 @@
     "brandId": 1,
     "menuName": "아이스 카페 아메리카노",
     "img": "http://img.com",
-    "price": 4500,
-    "size": "tall 355ml",
-    "temperature": "ICE",
     "type": "COFFEE"
 }
 ```
@@ -48,9 +45,6 @@
 		"brandId": 1,
 		"menuName": "아이스 카페 아메리카노",
 		"img": "http://img.com",
-		"price": 4500,
-		"size": "tall 355ml",
-		"temperature": "ICE",
 		"type": "COFFEE",
 		"createdTime": "2023-11-16 10:57:31",
 		"updatedTime": null
@@ -60,9 +54,6 @@
 		"brandId": 1,
 		"menuName": "카페 아메리카노",
 		"img": "http://img.com",
-		"price": 4500,
-		"size": "tall 355ml",
-		"temperature": "HOT",
 		"type": "COFFEE",
 		"createdTime": "2023-11-16 10:57:31",
 		"updatedTime": null
@@ -91,9 +82,6 @@
 	"brandId": 1,
 	"menuName": "아이스 카페 아메리카노",
 	"img": "http://img.com",
-	"price": 4500,
-	"size": "tall 355ml",
-	"temperature": "ICE",
 	"type": "COFFEE",
 	"createdTime": "2023-11-16 10:57:31",
 	"updatedTime": null
@@ -110,9 +98,6 @@
 {
     "menuName": "카페 아메리카노",
     "img": "http://img.com",
-    "price": 4500,
-    "size": "tall 355ml",
-    "temperature": "HOT",
     "type": "COFFEE"
 }
 ```
