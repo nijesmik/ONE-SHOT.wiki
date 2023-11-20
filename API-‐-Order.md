@@ -7,7 +7,7 @@
 ```json
 [POST] /api/order/create
 ```
-service : 0 - 노출 | 1 - 노출 안함
+service : 0 - 종료 안됨 | 1 - 종료됨
 
 비회원은 user_id를 0으로 세션에 등록해야함
 
@@ -75,6 +75,26 @@ service : 0 - 노출 | 1 - 노출 안함
 	]
 }
 ```
+
+## 주문서 수정 (U)
+
+### request
+
+```json
+[PATCH] /api/order/update/{orderId}
+
+{
+    "service" : 1
+}
+```
+service : 0 - 종료 안됨 | 1 - 종료됨
+
+### response
+
+| value | http status code |
+| ----- | ---------------- |
+| `0`   | 500              |
+| `1`   | 200              |
 
 ## 주문서 삭제 (D)
 
