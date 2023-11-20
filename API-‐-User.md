@@ -13,7 +13,7 @@
     "nickname": "김싸피"
 }
 ```
-
+admin : 0 | 1
 ### response
 
 | value | http status code |
