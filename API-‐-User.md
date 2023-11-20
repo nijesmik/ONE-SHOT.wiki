@@ -80,7 +80,7 @@ admin : 0 | 1
     "admin": 1
 }
 ```
-
+admin : 0 | 1
 ### reponse
 
 | value | http status code |
