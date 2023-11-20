@@ -17,6 +17,7 @@
 }
 ```
 size : "S" | "M" | "L"
+
 temperature : "ICE" | "HOT" | "ELSE"
 
 ### response
