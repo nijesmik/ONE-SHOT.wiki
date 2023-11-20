@@ -7,6 +7,7 @@
 ```json
 [POST] /api/order/create
 ```
+비회원은 user_id를 0으로 세션에 등록해야함
 
 ### reponse
 
