@@ -10,7 +10,7 @@
 {
     "orderId": 1,
     "menuDetailId": 1,
-    "orderUser": "김싸피",
+    "name": "김싸피",
     "amount": 2
 }
 ```
@@ -37,7 +37,7 @@
 	"orderDetailId": 1,
 	"orderId": 1,
 	"menuId": 1,
-	"orderUser": "김싸피",
+	"name": "김싸피",
 	"amount": 2,
 	"createdTime": "2023-11-16 10:57:31",
 	"updatedTime": null
