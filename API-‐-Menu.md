@@ -28,8 +28,11 @@
 ### request
 
 ```json
-[GET] /api/menu?brandId={brandId}
+[GET] /api/menu
 ```
+| query string          |
+| --------------------- |
+| `brandId={brandId}`   |
 
 ### reponse
 
