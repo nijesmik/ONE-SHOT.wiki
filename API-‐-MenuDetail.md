@@ -27,7 +27,35 @@ temperature : "ICE" | "HOT" | "ELSE"
 | `0`   | 500              |
 | `1`   | 201              |
 
-## 메뉴 상세 조회 (R)
+## 주문별 메뉴 상세 조회 (R)
+
+### request
+
+```json
+[GET] /api/menu-detail
+```
+
+### response
+
+|        | http status code |
+| ------ | ---------------- |
+| `json` | 200              |
+| ` `    | 401              |
+
+```json
+{
+    "menuDetailId": 1,
+    "menuId": 1,
+    "price": 3000,
+    "size": "S",
+    "sizeName": "tall 355ml",
+    "temperature": "ICE",
+    "createdTime": "2023-11-16 10:57:31",
+    "updatedTime": null
+}
+```
+
+## 개별 메뉴 상세 조회 (R)
 
 ### request
 
