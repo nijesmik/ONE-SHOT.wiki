@@ -9,7 +9,7 @@
 
 {
     "orderId": 1,
-    "menuId": 1,
+    "menuDetailId": 1,
     "orderUser": "김싸피",
     "amount": 2
 }
