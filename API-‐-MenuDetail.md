@@ -34,6 +34,9 @@ temperature : "ICE" | "HOT" | "ELSE"
 ```json
 [GET] /api/menu-detail
 ```
+| query string          |
+| --------------------- |
+| `menuId={menuId}`     |
 
 ### response
 
@@ -43,16 +46,29 @@ temperature : "ICE" | "HOT" | "ELSE"
 | ` `    | 401              |
 
 ```json
-{
-    "menuDetailId": 1,
-    "menuId": 1,
-    "price": 3000,
-    "size": "S",
-    "sizeName": "tall 355ml",
-    "temperature": "ICE",
-    "createdTime": "2023-11-16 10:57:31",
-    "updatedTime": null
-}
+
+[
+	{
+ 	    "menuDetailId": 1,
+	    "menuId": 1,
+	    "price": 3000,
+	    "size": "S",
+	    "sizeName": "tall 355ml",
+	    "temperature": "ICE",
+	    "createdTime": "2023-11-16 10:57:31",
+	    "updatedTime": null
+	},
+	{
+ 	    "menuDetailId": 2,
+	    "menuId": 1,
+	    "price": 3500,
+	    "size": "M",
+	    "sizeName": "tall 355ml",
+	    "temperature": "HOT",
+	    "createdTime": "2023-11-16 10:57:31",
+	    "updatedTime": null
+	}
+]
 ```
 
 ## 개별 메뉴 상세 조회 (R)
