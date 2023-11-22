@@ -95,6 +95,9 @@
 	"menuName": "아이스 카페 아메리카노",
 	"img": "http://img.com",
 	"type": "COFFEE",
+        "defaultPrice": 0,
+        "defaultSize": null,
+        "defaultSizeName": null,
 	"createdTime": "2023-11-16 10:57:31",
 	"updatedTime": null
 }
