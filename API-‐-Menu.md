@@ -45,26 +45,30 @@
 {
         "menuType" : ["커피","라떼","아이스티"],
         "menuList" :[
-	    {
-		"menuId": 1,
-		"brandId": 1,
-		"menuName": "아이스 카페 아메리카노",
-		"img": "http://img.com",
-		"type": "커피",
-                "price": 3000,
-		"createdTime": "2023-11-16 10:57:31",
-		"updatedTime": null
-    	    },
-	    {
-		"menuId": 2,
-		"brandId": 1,
-		"menuName": "카페 아메리카노",
-		"img": "http://img.com",
-		"type": "커피",
-                "price": 3000,
-		"createdTime": "2023-11-16 10:57:31",
-		"updatedTime": null
-	    }
+	                {
+                            "menuId": 39,
+                            "brandId": 1,
+                            "menuName": "고구마 라떼",
+                            "img": "https://www.mmthcoffee.com/files/menu/149584b027f37949651152ad07fcca7f.png",
+                            "type": "논커피",
+                            "defaultPrice": 3100,
+                            "defaultSize": "M",
+                            "defaultSizeName": "미디움",
+                            "createdTime": "2023-11-21 15:53:12",
+                            "updatedTime": null
+                        },
+                        {
+                            "menuId": 51,
+                            "brandId": 1,
+                            "menuName": "깔라만시 에이드",
+                            "img": "https://www.mmthcoffee.com/files/menu/c77ff17d91b29c1e79f8536764dcc8b0.png",
+                            "type": "티·에이드",
+                            "defaultPrice": 3600,
+                            "defaultSize": "M",
+                            "defaultSizeName": "미디움",
+                            "createdTime": "2023-11-21 15:53:12",
+                            "updatedTime": null
+            }
         ]
 }
 ```
