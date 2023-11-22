@@ -57,7 +57,7 @@ service : 0 - 종료 안됨 | 1 - 종료됨
 		{
 			"orderDetailId": 1,
 			"orderId": 1,
-			"menuId": 1,
+			"menuDetailId": 1,
 			"orderUser": "김싸피",
 			"amount": 2,
 			"createdTime": "2023-11-16 10:57:31",
@@ -66,7 +66,7 @@ service : 0 - 종료 안됨 | 1 - 종료됨
 		{
 			"orderDetailId": 2,
 			"orderId": 1,
-			"menuId": 1,
+			"menuDetailId": 1,
 			"orderUser": "홍싸피",
 			"amount": 2,
 			"createdTime": "2023-11-16 10:57:31",
