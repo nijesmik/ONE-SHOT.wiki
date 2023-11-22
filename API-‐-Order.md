@@ -7,6 +7,9 @@
 ```json
 [POST] /api/order/create
 ```
+| query string          |
+| --------------------- |
+| `brandId={brandId}` |
 service : 0 - 종료 안됨 | 1 - 종료됨
 
 비회원은 user_id를 0으로 세션에 등록해야함
@@ -30,10 +33,10 @@ service : 0 - 종료 안됨 | 1 - 종료됨
 [GET] /api/order
 ```
 
-| query string          |
-| --------------------- |
-| `orderCode=sdli9ursd` |
-| `admin=1`             |
+| query string           |
+| ---------------------  |
+| `orderCode={orderCode}`|
+| `admin={admin}`        |
 
 ### reponse
 
