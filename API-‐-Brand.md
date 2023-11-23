@@ -43,6 +43,7 @@
 		"brandName": "스타벅스",
 		"logo": "https://img.com",
 		"brandUrl": "https://crawling.com",
+                "service": 1,
 		"createdTime": "2023-11-16 10:57:31",
 		"updatedTime": null
 	},
@@ -51,6 +52,7 @@
 		"brandName": "매머드 커피",
 		"logo": "https://img2.com",
 		"brandUrl": "https://crawling2.com",
+                "service": 1,
 		"createdTime": "2023-11-16 10:57:31",
 		"updatedTime": null
 	}
@@ -67,9 +69,11 @@
 {
     "brandName": "스타벅스",
     "logo": "https://img.com",
+    "service": 0,
     "brandUrl": "https://crawling.com"
 }
 ```
+serviece 서비스 여부 : 0 서비스 안함 | 1 서비스 함
 
 ### response
 
