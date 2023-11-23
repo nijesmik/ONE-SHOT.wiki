@@ -18,7 +18,7 @@ service : 0 - 종료 안됨 | 1 - 종료됨
 
 | value  | http status code |
 | ------ | ---------------- |
-| `json` | 201              |
+| `String` | 201            |
 | ` `    | 500              |
 
 ```json
