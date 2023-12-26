@@ -1,1 +1,1 @@
-![ONESHOT_WireFrame](https://github.com/nijesmik/ONE-SHOT/assets/91243743/365d2dc5-ed30-424b-964c-7dd6e8ffaa67)
+<img width="7068" alt="와이어프레임" src="https://github.com/nijesmik/ONE-SHOT/assets/128948538/eb749767-87ae-4346-a137-9b4295bec242">
